@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Sanitized SignalPrice dashboard mockup</title>
+  <desc id="desc">Demo dashboard view with placeholder inventory and pricing health data.</desc>
+  <rect width="1200" height="760" fill="#f6f8fb"/>
+  <rect x="0" y="0" width="1200" height="68" fill="#111827"/>
+  <text x="36" y="43" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="700">SignalPrice</text>
+  <text x="1030" y="42" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="15">Demo workspace</text>
+  <rect x="32" y="100" width="1136" height="92" rx="6" fill="#ffffff" stroke="#d7dde8"/>
+  <text x="60" y="137" fill="#111827" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="700">Pricing command center</text>
+  <text x="60" y="166" fill="#64748b" font-family="Inter, Arial, sans-serif" font-size="16">Sanitized portfolio view using demo inventory only.</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <rect x="32" y="224" width="260" height="116" rx="6" fill="#ffffff" stroke="#d7dde8"/>
+    <text x="56" y="258" fill="#64748b" font-size="14">Inventory health</text>
+    <text x="56" y="296" fill="#111827" font-size="34" font-weight="700">Healthy</text>
+    <text x="56" y="320" fill="#16a34a" font-size="14">Ready for repricing</text>
+    <rect x="312" y="224" width="260" height="116" rx="6" fill="#ffffff" stroke="#d7dde8"/>
+    <text x="336" y="258" fill="#64748b" font-size="14">Automation status</text>
+    <text x="336" y="296" fill="#111827" font-size="34" font-weight="700">Active</text>
+    <text x="336" y="320" fill="#2563eb" font-size="14">Event-driven processing</text>
+    <rect x="592" y="224" width="260" height="116" rx="6" fill="#ffffff" stroke="#d7dde8"/>
+    <text x="616" y="258" fill="#64748b" font-size="14">AI recommendations</text>
+    <text x="616" y="296" fill="#111827" font-size="34" font-weight="700">Queued</text>
+    <text x="616" y="320" fill="#7c3aed" font-size="14">Background workers</text>
+    <rect x="872" y="224" width="296" height="116" rx="6" fill="#ffffff" stroke="#d7dde8"/>
+    <text x="896" y="258" fill="#64748b" font-size="14">Billing gate</text>
+    <text x="896" y="296" fill="#111827" font-size="34" font-weight="700">Plan OK</text>
+    <text x="896" y="320" fill="#0f766e" font-size="14">Subscription-aware access</text>
+  </g>
+  <rect x="32" y="372" width="730" height="316" rx="6" fill="#ffffff" stroke="#d7dde8"/>
+  <text x="60" y="410" fill="#111827" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">Demo inventory signals</text>
+  <line x1="60" y1="438" x2="734" y2="438" stroke="#e5e7eb"/>
+  <g font-family="Inter, Arial, sans-serif" font-size="14">
+    <text x="60" y="468" fill="#64748b">Item</text>
+    <text x="274" y="468" fill="#64748b">Channel state</text>
+    <text x="468" y="468" fill="#64748b">Policy</text>
+    <text x="612" y="468" fill="#64748b">Action</text>
+    <line x1="60" y1="486" x2="734" y2="486" stroke="#eef2f7"/>
+    <text x="60" y="520" fill="#111827">DEMO-A1</text>
+    <text x="274" y="520" fill="#16a34a">Competitive</text>
+    <text x="468" y="520" fill="#111827">Margin guard</text>
+    <text x="612" y="520" fill="#2563eb">Monitor</text>
+    <line x1="60" y1="542" x2="734" y2="542" stroke="#eef2f7"/>
+    <text x="60" y="576" fill="#111827">DEMO-B2</text>
+    <text x="274" y="576" fill="#ca8a04">Needs review</text>
+    <text x="468" y="576" fill="#111827">Buy box goal</text>
+    <text x="612" y="576" fill="#7c3aed">Recommend</text>
+    <line x1="60" y1="598" x2="734" y2="598" stroke="#eef2f7"/>
+    <text x="60" y="632" fill="#111827">DEMO-C3</text>
+    <text x="274" y="632" fill="#16a34a">Protected</text>
+    <text x="468" y="632" fill="#111827">Floor guard</text>
+    <text x="612" y="632" fill="#2563eb">Hold</text>
+  </g>
+  <rect x="792" y="372" width="376" height="316" rx="6" fill="#ffffff" stroke="#d7dde8"/>
+  <text x="820" y="410" fill="#111827" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">Workflow progress</text>
+  <g font-family="Inter, Arial, sans-serif" font-size="15">
+    <circle cx="838" cy="458" r="8" fill="#16a34a"/>
+    <text x="862" y="463" fill="#111827">Marketplace connection verified</text>
+    <circle cx="838" cy="506" r="8" fill="#16a34a"/>
+    <text x="862" y="511" fill="#111827">Cost data imported</text>
+    <circle cx="838" cy="554" r="8" fill="#2563eb"/>
+    <text x="862" y="559" fill="#111827">Pricing policies active</text>
+    <circle cx="838" cy="602" r="8" fill="#7c3aed"/>
+    <text x="862" y="607" fill="#111827">AI recommendations pending</text>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Sanitized onboarding mockup</title>
+  <desc id="desc">Demo onboarding checklist for connecting a seller account and configuring repricing.</desc>
+  <rect width="1200" height="760" fill="#f6f8fb"/>
+  <rect x="64" y="56" width="1072" height="648" rx="8" fill="#ffffff" stroke="#d7dde8"/>
+  <text x="104" y="112" fill="#111827" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700">Seller setup</text>
+  <text x="104" y="146" fill="#64748b" font-family="Inter, Arial, sans-serif" font-size="16">Demo onboarding flow with placeholder data.</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <rect x="104" y="198" width="992" height="84" rx="6" fill="#f8fafc" stroke="#d7dde8"/>
+    <circle cx="144" cy="240" r="15" fill="#16a34a"/>
+    <path d="M137 240 l5 5 l10 -12" fill="none" stroke="#fff" stroke-width="3"/>
+    <text x="180" y="234" fill="#111827" font-size="18" font-weight="700">Create account</text>
+    <text x="180" y="260" fill="#64748b" font-size="14">Authentication, workspace, and billing-aware access.</text>
+    <rect x="104" y="306" width="992" height="84" rx="6" fill="#f8fafc" stroke="#d7dde8"/>
+    <circle cx="144" cy="348" r="15" fill="#16a34a"/>
+    <path d="M137 348 l5 5 l10 -12" fill="none" stroke="#fff" stroke-width="3"/>
+    <text x="180" y="342" fill="#111827" font-size="18" font-weight="700">Connect marketplace</text>
+    <text x="180" y="368" fill="#64748b" font-size="14">OAuth-style connection and seller-scoped credential storage.</text>
+    <rect x="104" y="414" width="992" height="84" rx="6" fill="#eef6ff" stroke="#93c5fd"/>
+    <circle cx="144" cy="456" r="15" fill="#2563eb"/>
+    <text x="139" y="462" fill="#fff" font-size="16" font-weight="700">3</text>
+    <text x="180" y="450" fill="#111827" font-size="18" font-weight="700">Import inventory and costs</text>
+    <text x="180" y="476" fill="#64748b" font-size="14">Background processing validates data and prepares pricing inputs.</text>
+    <rect x="104" y="522" width="992" height="84" rx="6" fill="#f8fafc" stroke="#d7dde8"/>
+    <circle cx="144" cy="564" r="15" fill="#94a3b8"/>
+    <text x="139" y="570" fill="#fff" font-size="16" font-weight="700">4</text>
+    <text x="180" y="558" fill="#111827" font-size="18" font-weight="700">Choose pricing policy</text>
+    <text x="180" y="584" fill="#64748b" font-size="14">Rules, guardrails, and AI-assisted recommendations.</text>
+  </g>
+</svg>

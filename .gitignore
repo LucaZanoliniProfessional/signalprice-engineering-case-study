@@ -1,0 +1,6 @@
+# Local preview/build artifacts
+.DS_Store
+Thumbs.db
+*.log
+tmp/
+node_modules/

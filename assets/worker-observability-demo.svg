@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Sanitized worker observability mockup</title>
+  <desc id="desc">Demo admin observability view with generic queues and worker health.</desc>
+  <rect width="1200" height="760" fill="#f7f8fb"/>
+  <rect x="40" y="44" width="1120" height="672" rx="8" fill="#ffffff" stroke="#d7dde8"/>
+  <text x="80" y="102" fill="#111827" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700">Worker observability</text>
+  <text x="80" y="134" fill="#64748b" font-family="Inter, Arial, sans-serif" font-size="16">Sanitized admin view. Generic workers, no hostnames or production log data.</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <rect x="80" y="184" width="320" height="132" rx="6" fill="#f8fafc" stroke="#d7dde8"/>
+    <text x="108" y="224" fill="#64748b" font-size="14">Planning queue</text>
+    <text x="108" y="264" fill="#111827" font-size="32" font-weight="700">Normal</text>
+    <text x="108" y="290" fill="#16a34a" font-size="14">Workers available</text>
+    <rect x="440" y="184" width="320" height="132" rx="6" fill="#f8fafc" stroke="#d7dde8"/>
+    <text x="468" y="224" fill="#64748b" font-size="14">Repricing queue</text>
+    <text x="468" y="264" fill="#111827" font-size="32" font-weight="700">Active</text>
+    <text x="468" y="290" fill="#2563eb" font-size="14">Event-driven workload</text>
+    <rect x="800" y="184" width="320" height="132" rx="6" fill="#f8fafc" stroke="#d7dde8"/>
+    <text x="828" y="224" fill="#64748b" font-size="14">AI queue</text>
+    <text x="828" y="264" fill="#111827" font-size="32" font-weight="700">Throttled</text>
+    <text x="828" y="290" fill="#7c3aed" font-size="14">External API aware</text>
+  </g>
+  <rect x="80" y="360" width="1040" height="286" rx="6" fill="#ffffff" stroke="#d7dde8"/>
+  <text x="108" y="400" fill="#111827" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">Generic worker activity</text>
+  <g font-family="Inter, Arial, sans-serif" font-size="15">
+    <text x="108" y="448" fill="#64748b">Worker class</text>
+    <text x="372" y="448" fill="#64748b">Responsibility</text>
+    <text x="760" y="448" fill="#64748b">Status</text>
+    <line x1="108" y1="466" x2="1092" y2="466" stroke="#e5e7eb"/>
+    <text x="108" y="500" fill="#111827">Planner</text>
+    <text x="372" y="500" fill="#111827">Prepare inventory and user workflow state</text>
+    <text x="760" y="500" fill="#16a34a">Healthy</text>
+    <line x1="108" y1="522" x2="1092" y2="522" stroke="#eef2f7"/>
+    <text x="108" y="556" fill="#111827">Repricer</text>
+    <text x="372" y="556" fill="#111827">Handle marketplace events and batch sweeps</text>
+    <text x="760" y="556" fill="#2563eb">Processing</text>
+    <line x1="108" y1="578" x2="1092" y2="578" stroke="#eef2f7"/>
+    <text x="108" y="612" fill="#111827">Enrichment</text>
+    <text x="372" y="612" fill="#111827">Refresh marketplace signals safely</text>
+    <text x="760" y="612" fill="#16a34a">Healthy</text>
+  </g>
+</svg>
