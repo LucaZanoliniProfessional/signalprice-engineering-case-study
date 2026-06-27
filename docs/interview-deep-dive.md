@@ -1,6 +1,6 @@
 # Interview Deep Dive
 
-These are safe prompts an interviewer can use to evaluate the private SignalPrice work without requiring the source code to be public.
+This is a public, sanitized technical page. These are safe prompts an interviewer can use to evaluate the private SignalPrice work without requiring the source code to be public.
 
 ## Product And Ownership
 

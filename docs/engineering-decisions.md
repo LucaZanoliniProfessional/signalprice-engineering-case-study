@@ -1,6 +1,6 @@
 # Engineering Decisions
 
-This file summarizes several decisions that shaped SignalPrice. It is intentionally implementation-level enough to show judgment, but not detailed enough to expose private operations or proprietary pricing logic.
+This is a public, sanitized technical page. It summarizes several decisions that shaped SignalPrice without exposing private operations, customer data, or proprietary pricing logic.
 
 ## Keep The Product A Focused Monolith
 

@@ -1,8 +1,8 @@
 # SignalPrice Engineering Case Study
 
-SignalPrice is a solo-built Amazon repricing SaaS that combines a multi-tenant web app, marketplace integrations, billing, AI-assisted pricing recommendations, and event-driven background processing.
+SignalPrice is a solo-built Amazon repricing SaaS that helps sellers manage pricing workflows, marketplace data, subscriptions, and background automation.
 
-This repository is a public, sanitized engineering case study. The production source code remains private to protect customer data, proprietary pricing logic, deployment details, and marketplace credentials. I can walk through the private codebase and architecture live in an interview.
+Everything in this repository is public and safe to share. It is a sanitized case study, not the real application source code. The production code remains private to protect customer data, proprietary pricing logic, deployment details, and marketplace credentials. I can walk through the private codebase and architecture live in an interview.
 
 ## What I Built
 
@@ -79,7 +79,9 @@ These are scrubbed visual mockups based on real product workflows. They use demo
 - **Operational safety:** deployments are treated as production changes with checks, service boundaries, and rollback-aware discipline.
 - **Pragmatic observability:** admin views and logs expose worker state, queue progress, and user-level processing without requiring shell access for routine checks.
 
-## Deeper Reading
+## Public Technical Pages
+
+These pages are public-facing too. They explain the work at a higher technical level without exposing private code, customer data, infrastructure details, or proprietary pricing logic.
 
 - [Architecture overview](docs/architecture.md)
 - [Engineering decisions](docs/engineering-decisions.md)

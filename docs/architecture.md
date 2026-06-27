@@ -1,5 +1,7 @@
 # Architecture Overview
 
+This is a public, sanitized technical page. It explains the shape of the system without exposing production source code, customer data, private infrastructure details, or proprietary pricing logic.
+
 SignalPrice is built as a focused SaaS monolith with dedicated background workers. The web application and API stay straightforward, while asynchronous work handles marketplace synchronization, pricing recommendations, repricing sweeps, and operational monitoring.
 
 ## Main Surfaces
